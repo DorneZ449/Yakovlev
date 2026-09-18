@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">hello</string>
+    <string name="hello_world">Hello World!</string>
+    <string name="button_text">Нажми</string>
+    <string name="hint_name">Введите имя собаки</string>
+    <string name="hello_dog">Здравствуй собака!</string>
+    <string name="hello_prefix">Привет, </string>
+</resources>
