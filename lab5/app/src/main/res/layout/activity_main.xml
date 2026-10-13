@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/editTextName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_name" />
+
+    <EditText
+        android:id="@+id/editTextYearBirth"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_year_birth"
+        android:inputType="numberDecimal" />
+
+    <TextView
+        android:id="@+id/textViewStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/status_label" />
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="181dp">
+
+        <RadioButton
+            android:id="@+id/radioSchoolboy"
+            android:layout_width="179dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="onRadioClick"
+            android:text="@string/radio_schoolboy" />
+
+        <RadioButton
+            android:id="@+id/radioStudent"
+            android:layout_width="179dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:checked="true"
+            android:onClick="onRadioClick"
+            android:text="@string/radio_student" />
+
+        <RadioButton
+            android:id="@+id/radioEngineer"
+            android:layout_width="179dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:onClick="onRadioClick"
+            android:text="@string/radio_engineer" />
+    </RadioGroup>
+
+    <!-- Задание: два флажка (CheckBox) -->
+    <CheckBox
+        android:id="@+id/checkStipend"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/check_stipend" />
+
+    <CheckBox
+        android:id="@+id/checkWork"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/check_work" />
+
+    <Button
+        android:id="@+id/button_OK"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:onClick="onClick"
+        android:text="@android:string/ok" />
+
+</LinearLayout>

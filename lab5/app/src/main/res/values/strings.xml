@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">DataTransfer</string>
+
+    <!-- Задание: все текстовые строки перенесены в strings.xml -->
+    <string name="hint_name">Введите фамилию</string>
+    <string name="hint_year_birth">Введите год рождения</string>
+    <string name="status_label">Социальное положение</string>
+    <string name="radio_schoolboy">Школьник</string>
+    <string name="radio_student">Студент</string>
+    <string name="radio_engineer">Инженер</string>
+
+    <!-- Задание: два флажка (CheckBox) -->
+    <string name="check_stipend">Получает стипендию</string>
+    <string name="check_work">Работает</string>
+
+    <!-- Подписи второго экрана -->
+    <string name="second_name_label">Фамилия</string>
+    <string name="second_birthday_label">Год рождения</string>
+    <string name="second_status_label">Социальное положение</string>
+    <string name="second_extra_label">Дополнительные сведения</string>
+    <string name="second_default_value">TextView</string>
+</resources>

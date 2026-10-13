@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_name_label" />
+
+    <TextView
+        android:id="@+id/textView_SecondName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_default_value"
+        android:textColor="@color/colorAccent"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_birthday_label" />
+
+    <TextView
+        android:id="@+id/textView_SecondBirthday"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_default_value"
+        android:textColor="@color/colorAccent"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_status_label" />
+
+    <TextView
+        android:id="@+id/textView_SecondStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_default_value"
+        android:textColor="@color/colorAccent"
+        android:textSize="18sp" />
+
+    <!-- Данные флажков -->
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_extra_label" />
+
+    <TextView
+        android:id="@+id/textView_SecondExtra"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_default_value"
+        android:textColor="@color/colorAccent"
+        android:textSize="18sp" />
+</LinearLayout>
