@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Directory</string>
+
+    <!-- Задание: меню состоит из 10 команд -->
+    <string name="menuIdentifier">Идентификатор</string>
+    <string name="menuComment">Комментарий</string>
+    <string name="menuVariable">Переменная</string>
+    <string name="menuArgument">Аргумент</string>
+    <string name="menuParameter">Параметр</string>
+    <string name="menuArray">Массив</string>
+    <string name="menuLoop">Цикл</string>
+    <string name="menuFunction">Функция</string>
+    <string name="menuClass">Класс</string>
+    <string name="menuObject">Объект</string>
+
+    <!-- Статьи справочника -->
+    <string name="strIdentifier">
+        <b>Идентификатор</b> - это последовательность букв, цифр и символов
+        подчеркивания, не разделенных пробелами.
+    </string>
+    <string name="strComment">
+        <b>Комментарий</b> служит для облегчения понимания исходного текста
+        программы. Компилятор игнорирует комментарии, поэтому они не влияют
+        на работу приложения.
+    </string>
+    <string name="strVariable">
+        <b>Переменная</b> - это именованная область памяти, предназначенная
+        для хранения данных. В языке Java переменные имеют строгий тип.
+    </string>
+    <string name="strArgument">
+        <b>Аргумент</b> - передаваемое функции значение. Аргументы указываются
+        в круглых скобках при вызове метода.
+    </string>
+    <string name="strParameter">
+        <b>Параметр</b> - переменная, принимающее значение аргумента.
+        Параметры описываются в заголовке метода.
+    </string>
+    <string name="strArray">
+        <b>Массив</b> - это упорядоченный набор однотипных элементов,
+        доступ к которым выполняется по индексу. Индексация начинается с нуля.
+    </string>
+    <string name="strLoop">
+        <b>Цикл</b> - конструкция языка программирования, позволяющая
+        многократно выполнять блок операторов. В Java это операторы for,
+        while и do-while.
+    </string>
+    <string name="strFunction">
+        <b>Функция</b> (метод) - именованный блок кода, выполняющий
+        определенную задачу и допускающий многократный вызов из разных
+        мест программы.
+    </string>
+    <string name="strClass">
+        <b>Класс</b> - это шаблон (описание) для создания объектов,
+        объединяющий данные и методы их обработки.
+    </string>
+    <string name="strObject">
+        <b>Объект</b> - экземпляр класса, обладающий состоянием (поля),
+        поведением (методы) и индивидуальностью (идентификатор).
+    </string>
+</resources>

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuIdentifier"
+        android:orderInCategory="100"
+        android:title="@string/menuIdentifier"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuComment"
+        android:orderInCategory="200"
+        android:title="@string/menuComment"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuVariable"
+        android:orderInCategory="300"
+        android:title="@string/menuVariable"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuArgument"
+        android:orderInCategory="400"
+        android:title="@string/menuArgument"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuParameter"
+        android:orderInCategory="500"
+        android:title="@string/menuParameter"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuArray"
+        android:orderInCategory="600"
+        android:title="@string/menuArray"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuLoop"
+        android:orderInCategory="700"
+        android:title="@string/menuLoop"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuFunction"
+        android:orderInCategory="800"
+        android:title="@string/menuFunction"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuClass"
+        android:orderInCategory="900"
+        android:title="@string/menuClass"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menuObject"
+        android:orderInCategory="1000"
+        android:title="@string/menuObject"
+        app:showAsAction="never" />
+</menu>
